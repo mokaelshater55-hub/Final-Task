@@ -1,0 +1,19 @@
+body {
+    background-color: greenyellow;
+    font-family: Arial;
+    text-align: center;
+}
+
+p {
+    color: blue;
+    font-size: 20px;
+    text-decoration: underline;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    line-height: 30px;
+    border: 3px solid gray;
+    border-radius: 20px;
+    padding: 25px;
+    margin: 30px;
+    box-shadow: 10px 20px 10px black;
+}
